@@ -49,7 +49,7 @@ background-image: none !important}
 table{
 background-color: var(--darky-bg) !important;
 border-color: var(--darky-dim) !important}
-:is(dl,dd,table table,[class*="content"],[class*="container"]:not([class*="shaka"])){
+:is(dl,dd,table table,[class*="content"],div:not([class*="shaka"],[class*="player"],[id*="player"])){
 background-color: var(--darky-bg) !important}
 :is(textarea,[role="checkbox"] *,input:not([type="image"],[type="checkbox"],[type="radio"],[type="range"]),button:not([class*="play"],[id*="play"],[class*="icon"],[class*="link"],[class*="vjs-"],[class*="control-bar"])){
 background: var(--darky-bg) !important;
