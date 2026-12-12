@@ -3,7 +3,7 @@
 @namespace    darky-global
 @author       loki (previosly luckymouse)
 @description  Adding changes if I can,when I can.
-@version      20261212.1507
+@version      20261212.1521
 @license      CC0-1.0
 @preprocessor uso
 ==/UserStyle== */
@@ -26,7 +26,7 @@ color: var(--darky-txt) !important;
 border-color: var(--darky-dim) !important;
 outline-color: var(--darky-dim) !important;
 text-shadow: none !important}
-:is(html,body,section,div,main,header,article,footer,input:is([type="button"],[type="submit"],[type="reset"]),button:not([class*="play"],[id*="play"],[class*="icon"],[class*="link"],[class*="vjs-"],[class*="control-bar"])){
+:is(html,body,section,div,main,header,article,aside,footer,input:is([type="button"],[type="submit"],[type="reset"]),button:not([class*="play"],[id*="play"],[class*="icon"],[class*="link"],[class*="vjs-"],[class*="control-bar"])){
 background: var(--darky-bg) !important}
 body *:not(nav,menu,dialog,select,th,dt,caption,mark,code,pre,blockquote,[aria-modal],[role="dialog"],[role="menu"],[class*="slider"],[id*="ropdown"],[class*="ropdown"],:is([id*="menu"],[class*="menu"]):not(select),[class*="tooltip"],div:is([class*="popup"],[id*="popup"],[class*="modal"],[id*="modal"]),details [id*="list"],div[class*="overlay"],[data-paused],[data-pressed],[name*="icon"],[class*="switch"],[action="/search"] div,div:is([class*="hovercard"],[class*="detail"]),[class*="subscribe"],[class*="search"]){
 background-color: transparent !important}
